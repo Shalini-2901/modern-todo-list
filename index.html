@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern To-Do List</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+  <div class="bg-white p-6 rounded-xl shadow-xl w-full max-w-md">
+    <h1 class="text-3xl font-bold text-center mb-6 text-gray-800">My To-Do List</h1>
+    
+    <div class="flex mb-4">
+      <input id="taskInput" type="text" placeholder="Add a new task"
+             class="flex-1 p-3 rounded-l-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-400">
+      <button id="addBtn" class="bg-green-500 text-white px-5 rounded-r-xl hover:bg-green-600 transition">
+        <i class="fa fa-plus"></i>
+      </button>
+    </div>
+
+    <ul id="taskList" class="space-y-3">
+      <!-- Tasks will appear here -->
+    </ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
